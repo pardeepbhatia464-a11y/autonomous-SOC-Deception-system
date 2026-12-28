@@ -1,0 +1,40 @@
+{
+  "environment": "isolated_soc_lab",
+  "decoys": [
+    {
+      "id": "decoy-ssh-01",
+      "name": "Prod-Backup-SSH-Gateway",
+      "service": "SSH",
+      "host": "127.0.0.1",
+      "port": 2222,
+      "protocol": "SSH",
+      "enabled": true,
+      "banner": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6"
+    },
+    {
+      "id": "decoy-http-admin-01",
+      "name": "Internal-Admin-Portal",
+      "service": "HTTP_ADMIN",
+      "host": "127.0.0.1",
+      "port": 8081,
+      "protocol": "HTTP",
+      "enabled": true
+    },
+    {
+      "id": "decoy-canary-creds-01",
+      "name": "AWS_Prod_Keys_Backup",
+      "service": "CANARY_FILE",
+      "path": "data/canary_files/aws_prod_credentials.csv",
+      "protocol": "FILE_SYSTEM",
+      "enabled": true
+    },
+    {
+      "id": "decoy-canary-db-01",
+      "name": "Finance_DB_Dump_2026",
+      "service": "CANARY_TOKEN",
+      "path": "data/canary_files/finance_db_secrets.env",
+      "protocol": "HTTP_CALLBACK",
+      "enabled": true
+    }
+  ]
+}

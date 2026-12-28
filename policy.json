@@ -1,0 +1,21 @@
+{
+  "allowlisted_actions": [
+    "MONITOR_ONLY",
+    "ALERT_SOC_ANALYST",
+    "RATE_LIMIT_SOURCE",
+    "BLOCK_SOURCE_IP",
+    "ISOLATE_SOURCE",
+    "ROTATE_CANARY_CREDENTIALS"
+  ],
+  "auto_enforce_min_confidence": 0.85,
+  "auto_enforce_min_risk_score": 75,
+  "require_human_approval_for": [
+    "ISOLATE_SOURCE",
+    "BLOCK_SOURCE_IP"
+  ],
+  "protected_subnets": [
+    "127.0.0.1/32",
+    "10.0.0.0/24"
+  ],
+  "simulation_mode": true
+}
